@@ -59,7 +59,7 @@
     <article class="publication-item">
       <div class="publication-citation">
         <span class="publication-authors"><strong>SenGupta, S.</strong> (2027).</span>
-        <span class="publication-title">Rainchecks &amp; risk: Climate shocks, policy transitions, and SME credit dynamics.</span>
+        <span class="publication-title">Firm-level effects of AI attention on wages and productivity: A global comparative study.</span>
         <em>Technological Forecasting and Social Change, 235</em>, 124913.
         <a class="publication-link" href="https://doi.org/10.1016/j.techfore.2026.124913" rel="noopener" target="_blank">doi.org/10.1016/j.techfore.2026.124913</a>
       </div>
